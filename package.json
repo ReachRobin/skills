@@ -14,5 +14,13 @@
     "site:build": "pnpm -F @reachrobin/site build"
   },
   "packageManager": "pnpm@9.0.0",
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "overrides": {
+      "sharp": "^0.35.5",
+      "css-what": "^8.1.0"
+    }
+  }
 }

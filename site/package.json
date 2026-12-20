@@ -10,11 +10,12 @@
     "typecheck": "astro check"
   },
   "dependencies": {
-    "astro": "^5.18.2",
-    "marked": "^12.0.0"
+    "@astrojs/markdown-remark": "^7.3.0",
+    "astro": "^7.5.2",
+    "marked": "^12.0.2"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.0",
-    "typescript": "^5.4.0"
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3"
   }
 }
